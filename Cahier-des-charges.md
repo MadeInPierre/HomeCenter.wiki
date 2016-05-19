@@ -3,9 +3,7 @@ Le système d'exploitation tourne sur la plateforme Raspberry Pi fonctionnant so
  
 ## Contexte :
 Nous avons conçu ce projet dans le cadre de l'enseignement de spécialité d'Informatique et Science du Numérique durant l'année 2015-2016 en tant que projet final pour le baccalauréat.
- 
-## Sujet :
- 
+
 ## Contraintes :
 Notre principale contrainte est le temps : c'est pour cela que nous avons dû définir des priorités dans nos objectifs, et développer suivant ces priorités afin d'avoir un système le plus complet possible même sans avoir tout développé. Les parties non réalisées seront vues ainsi comme un approfondissement possible de notre projet.
  
