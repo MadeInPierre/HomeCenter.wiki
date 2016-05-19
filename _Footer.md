@@ -1,1 +1,1 @@
-Projet ISN, fait par Julien REBOUL, Priscille VALLA et Pierre LACLAU, Lycée Jean Jaurès St Clément de Rivière.
+Projet ISN fait par Julien REBOUL, Priscille VALLA et Pierre LACLAU, Lycée Jean Jaurès St Clément de Rivière.
