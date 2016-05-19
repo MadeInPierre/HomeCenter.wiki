@@ -1,12 +1,12 @@
-# Compatibilité :
+## Compatibilité :
 Le système d'exploitation tourne sur la plateforme Raspberry Pi fonctionnant sous linux Debian, connecté à un écran tactile. Notre interface sera développée avec Python 2.7. Il peut aussi fonctionner sur ordinateur ayant python 2.7 sans l'utilisation du tactile.
  
-# Contexte :
+## Contexte :
 Nous avons conçu ce projet dans le cadre de l'enseignement de spécialité d'Informatique et Science du Numérique durant l'année 2015-2016 en tant que projet final pour le baccalauréat.
  
-# Sujet :
+## Sujet :
  
-# Contraintes :
+## Contraintes :
 Notre principale contrainte est le temps : c'est pour cela que nous avons dû définir des priorités dans nos objectifs, et développer suivant ces priorités afin d'avoir un système le plus complet possible même sans avoir tout développé. Les parties non réalisées seront vues ainsi comme un approfondissement possible de notre projet.
  
 Il faut faire tester le système par des personnes qui ne connaissent pas le projet, et adapter l'application si elle n'est pas intuitive pour que le résultat se rapproche le plus possible d'un réel produit typiquement commercialisable.
@@ -27,6 +27,7 @@ Notre projet consiste à donner un accès rapide aux applications réellement ut
 * Un code au déverrouillage afin que l'interface, soit plus ergonomique et complète.
  
 * Certaines de ces applications vont utiliser des modules existants faits par les entreprises responsables du service que nous allons utiliser, comme la récupération de notifications Facebook, météo, calendrier…     
- 
+
 ## Exemple d'utilisation :
-		Prenons par exemple un étudiant, il peut; consulter ses devoirs et planifier ses journées avec l'application calendrier, se chronométrer, s'organiser en fonction de la météo. Le projet est donc dans ce cas-là une assistance qui va lui permettre d'optimiser son temps.
+
+Prenons par exemple un étudiant, il peut; consulter ses devoirs et planifier ses journées avec l'application calendrier, se chronométrer, s'organiser en fonction de la météo. Le projet est donc dans ce cas-là une assistance qui va lui permettre d'optimiser son temps.
