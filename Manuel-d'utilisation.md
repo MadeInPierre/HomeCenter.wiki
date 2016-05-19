@@ -6,7 +6,7 @@ L'utilisation du HomeCenter ne requiert pas forcément une connexion internet, o
 ## Utilisation
 L’utilisation est certifiée intuitive. Mais au cas où voici un manuel d'utilisation. Deux types d'interactions IHM (Interface Homme Machine) sont utilisées dans l'ensemble de l’interface : un balayage avec le doigt et un clic. Sur l'écran de démarrage et d'accueil, il suffit de suivre les indications qui apparaissent à l'écran 
 	
-!GitHub/screenshot1	
+!GitHub/screenshot1.PNG
 
 Pour l'écran de verrouillage, taper le code :
 		
