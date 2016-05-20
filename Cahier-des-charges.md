@@ -28,4 +28,4 @@ Notre projet consiste à donner un accès rapide aux applications réellement ut
 
 ## Exemple d'utilisation :
 
-Prenons par exemple un étudiant, il peut; consulter ses devoirs et planifier ses journées avec l'application calendrier, se chronométrer, s'organiser en fonction de la météo. Le projet est donc dans ce cas-là une assistance qui va lui permettre d'optimiser son temps.
+Prenons par exemple un étudiant, il peut; consulter ses devoirs et planifier ses journées avec l'application calendrier, se chronométrer, s'organiser en fonction de la météo et consulter l'actualité au réveil. Le projet est donc dans ce cas-là une assistance qui va lui permettre d'optimiser son temps.
