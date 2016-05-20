@@ -6,12 +6,12 @@ L'utilisation du HomeCenter ne requiert pas forcément une connexion internet, o
 ## Utilisation
 L’utilisation est certifiée intuitive. Mais au cas où voici un manuel d'utilisation. Deux types d'interactions IHM (Interface Homme Machine) sont utilisées dans l'ensemble de l’interface : un balayage avec le doigt et un clic. Sur l'écran de démarrage et d'accueil, il suffit de suivre les indications qui apparaissent à l'écran 
 	
-		SCREENSHOT. 
+		SCREENSHOT_1 . 
 
 Pour l'écran de verrouillage, taper le code (Il est fixé, c'est 1234) :
 		
-		SCREENSHOT. 
+		SCREENSHOT_2 et 2_BIS . 
 	 
 Enfin, pour les applications, une interaction peut aussi être nécessaire (ou pas) pour modifier un élément, changer d'écran, ouvrir une fenêtre contenant les détails d'un élément sélectionnable pour ne citer que ces possibilités. Pour cela il faut à nouveau soit glisser le doigt soit cliquer sur des icônes ou des flèches, 
 	
-		 SCREENSHOT D'UN GLISSEMENT ET D'UNE SELECTION
+		 SCREENSHOT_3 et 3_BIS .
