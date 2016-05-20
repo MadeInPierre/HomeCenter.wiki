@@ -33,6 +33,6 @@ De nombreux sites internet, blogs et autres supports ont été utilisés, que ce
 - https://www.youtube.com/
 - Paint.net (Application utilisée pour retoucher des images en matière de résolution, transparence...)
 
-### Historique
+## Historique
 
 Enfin, nous avons constamment mis à jour ce site depuis la création du projet, en expliquant quels ont été les changements. Vous pouvez consulter l'intégralité de l'évolution de notre projet [juste ici](https://github.com/MadeInPierre/HomeCenter/network) !
