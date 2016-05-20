@@ -8,7 +8,7 @@ L’utilisation est certifiée intuitive. Mais au cas où voici un manuel d'util
 	
 		SCREENSHOT. 
 
-Pour l'écran de verrouillage, taper le code :
+Pour l'écran de verrouillage, taper le code (Il est fixé, c'est 1234) :
 		
 		SCREENSHOT. 
 	 
