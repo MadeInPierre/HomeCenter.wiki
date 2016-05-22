@@ -15,7 +15,7 @@ Notre objectif général consiste à donner un accès rapide aux applications r�
 
 ## Le programme doit pouvoir :
 * Gérer les transitions d'écrans, l'affichage, la gestion des ressources, le traitement des entrées tactiles (reconnaissance de gestes) et distributions de ces entrées vers les applications actives. Cette partie a majoritairement déjà été développée par Pierre en début d'année, ce qui nous permet de nous concentrer sur la partie concrète de l'interface, soit les points suivants.   
-    * Comporter plusieurs applications graphiques et tactiles, dont :
+* Comporter plusieurs applications graphiques et tactiles, dont :
     * La météo c'est à dire l'affichage des prévisions météorologiques sur les 7 prochains jours, prises d'internet.
     * Les news (Le monde, figaro, le point) c'est à dire l'affichage des grands titres de l'actualité avec un design épuré.
     *  Une application regroupant Horloges Mondiales/Chronomètre/Minuteur soit les fonctions indispensables liées au temps.
