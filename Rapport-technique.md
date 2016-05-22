@@ -1,7 +1,7 @@
 ## Choix techniques :
 Le choix du langage de programmation s'est rapidement dirigé vers Python, un langage facile d'utilisation et déjà abordé en classe d'ISN. D'autres choix étaient possibles, comme le C# ou java, mais Python permet de créer un programme fonctionnel plus rapidement et efficacement.
 
-De plus, la communauté de ce langage étant extrêmement bien fournie, nous avons voulu avoir accès à la grande quantité de modules disponibles allant d'outils pour création d'interfaces graphiques à modules de récupération d'informations météorologiques ou d'actualités.
+De plus, la communauté de ce langage étant extrêmement bien fournie, nous voulions avoir accès à la grande quantité de modules disponibles allant d'outils pour création d'interfaces graphiques à modules de récupération d'informations météorologiques ou d'actualités.
 - Ce dernier point nous a cependant fait choisir la version 2.7 de Python, car la majeure partie de ces modules ne sont faits que pour cette version, dont certains que nous voulions utiliser.
 			
 Le choix de langage fait, nous devions ensuite nous organiser pour choisir les modules qui conviennent au projet. Le choix a été progressif, aboutissant aujourd'hui à la liste suivante :
