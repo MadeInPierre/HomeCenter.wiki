@@ -9,11 +9,9 @@ Notre principale contrainte est le temps : c'est pour cela que nous avons dû d�
 
 Il faut faire tester le système par des personnes qui ne connaissent pas le projet, et adapter l'application si elle n'est pas intuitive pour que le résultat se rapproche le plus possible d'un réel produit typiquement commercialisable.
 
-Notre projet étant une plateforme il était indispensable de trouver un moyen de transfert des fichiers/dossiers entre les camarades du groupe. Ainsi lorsque l'un de nous développe depuis son ordinateur le programme est modifié automatiquement sur ceux des autres membres du groupe. Nous avons choisi d'utiliser pour cela Google Drive qui est simple d'installation, gratuit et plutôt efficace.
+Notre projet étant une plateforme, il était indispensable de trouver un moyen de transfert des fichiers/dossiers entre les camarades du groupe. Ainsi lorsque l'un de nous développe depuis son ordinateur le programme est modifié automatiquement sur ceux des autres membres du groupe. Nous avons choisi d'utiliser pour cela Google Drive qui est simple d'installation, gratuit et plutôt efficace.
 
-Et tant donné que notre projet est un projet de groupe, il est important d'avoir une bonne cohésion afin d'avancer dans notre projet.
-
-Notre projet consiste à donner un accès rapide aux applications réellement utiles à l'utilisateur, nous devions donc nous concentrer uniquement sur celles-ci en priorité.
+Notre objectif général consiste à donner un accès rapide aux applications réellement utiles à l'utilisateur, et c'est pourquoi nous ne nous sommes concentrés que sur celles-ci en priorité.
 
 ## Le programme doit pouvoir :
 * Gérer les transitions d'écrans, l'affichage, la gestion des ressources, le traitement des entrées tactiles (reconnaissance de gestes) et distributions de ces entrées vers les applications actives. Cette partie a majoritairement déjà été développée par Pierre en début d'année, ce qui nous permet de nous concentrer sur la partie concrète de l'interface, soit les points suivants.   
