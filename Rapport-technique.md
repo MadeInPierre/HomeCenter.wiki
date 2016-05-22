@@ -9,9 +9,9 @@ Le choix de langage fait, nous devions ensuite nous organiser pour choisir les m
 - **Pyowm**, module fait pour récupérer les prévisions météo sur le site www.openweathermap.com 
 - **Feedparser**, module fait pour récupérer les actualités d'un site donné. Nous l'utilisons pour récupérer les actualités du site LeMonde.fr et les afficher dans l'application Actualités.
 - **Pushbullet.py**, module Python officiel du service www.Pushbullet.com qui permet d'envoyer et recevoir des notifications entre plusieurs appareils liés à un même compte. Ici, cliquer sur le titre d'un article LeMonde enverra ce dernier sur notre smartphone pour ensuite lire l'intégralité de l'article.
-- **Google Calendar API**, module officiel de Google Developers permettant de récupérer les événements d'un agenda Google quelconque. Nous l'avons lié au compte de Pierre, puisqu'il s'organise avec Google Agenda et marque les devoirs et autres.
+- **Google Calendar API**, module officiel de Google Developers permettant de récupérer les événements d'un agenda Google quelconque. Nous l'avons lié au compte de Pierre, puisqu'il s'organise avec Google Agenda et y marque les devoirs scolaires, entre autres.
 		
-L'installation de tous ces éléments est nécessaire pour que le système puisse s'exécuter, et une connexion internet doit également être active pour que ces modules puissent fonctionner. Revenez sur la page d'accueil du projet sur GitHub pour les instructions d'installation.
+L'installation de tous ces éléments est nécessaire pour que le système puisse s'exécuter, et une connexion internet doit également être active pour que ces modules puissent fonctionner. Revenez sur la [page d'accueil](https://github.com/MadeInPierre/HomeCenter) du projet sur GitHub pour les instructions d'installation.
 
 ## Structure du système :
 Le projet étant complexe, il fallait imaginer et préparer la structure générale du programme avant de se lancer dans le développement. Avant que la formation des groupes ne se fasse, Pierre avait déjà commencé à construire la plateforme générale du système (gérer les écrans, le tactile, les transitions et animations, l'activation des modules, chargement en mémoire des écrans utilisés et déchargement de ceux en fin d'exécution..), dont voici la structure :
