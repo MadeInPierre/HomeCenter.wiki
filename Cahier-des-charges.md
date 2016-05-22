@@ -1,5 +1,5 @@
 ## Compatibilité :
-Le système d'exploitation tourne sur la plateforme Raspberry Pi fonctionnant sous linux Debian, connecté à un écran tactile. Notre interface sera développée avec Python 2.7. Il peut aussi fonctionner sur ordinateur ayant python 2.7 sans l'utilisation du tactile.
+Le système d'exploitation tourne sur la plateforme Raspberry Pi fonctionnant sous linux Debian, connecté à un écran tactile. Notre interface sera développée avec Python 2.7. Il peut aussi fonctionner sur ordinateur ayant python 2.7 sans l'utilisation du tactile (mais avec la souris).
 
 ## Contexte :
 Nous avons conçu ce projet dans le cadre de l'enseignement de spécialité d'Informatique et Science du Numérique durant l'année 2015-2016 en tant que projet final pour le baccalauréat.
